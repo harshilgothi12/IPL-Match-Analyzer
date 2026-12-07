@@ -138,8 +138,3 @@ This project provides practical experience with Python programming, data manipul
 
 ## Author
 
-**Krish Aghara**
-
-GitHub: https://github.com/Krish-cloud-47
-
-**Project:** IPL Match Analyzer
