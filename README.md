@@ -136,5 +136,5 @@ The IPL Match Analyzer demonstrates how Python can be used for real-world data a
 
 This project provides practical experience with Python programming, data manipulation, object-oriented programming, file handling, and data visualization.
 
-## Author
+
 
